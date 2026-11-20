@@ -119,59 +119,6 @@
 
   <footer class="footer"><span class="footer-brand">hila<span class="footer-brand-dot">.</span></span><span>נבנה עם קצת קוד, הרבה סקרנות ולב.</span><a href="#home">בחזרה למעלה <i class="ti ti-arrow-up" aria-hidden="true"></i></a><span class="footer-year" id="year"></span></footer>
 
-  <aside class="floating-mp3-player" id="floating-mp3-player" aria-label="MP3 player. Click to expand or drag to move." dir="ltr">
-    <button class="mp3-expand" id="mp3-expand" type="button" aria-label="Expand MP3 player" aria-controls="mp3-player-content" aria-expanded="false">
-      <span class="mp3-expand-label" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 3v12.25a4.25 4.25 0 1 1-2-3.61V6.4L21 5V3l-5 1z"/></svg><span>OPEN PLAYER</span></span>
-    </button>
-    <div class="mp3-player-actions" aria-label="Player actions">
-      <button class="mp3-pip-toggle" id="mp3-pip-toggle" type="button" aria-label="Show player over other tabs" title="Show player over other tabs" hidden>POP OUT ↗</button>
-      <button class="mp3-remove" id="mp3-remove" type="button" aria-label="Remove MP3 player" title="Remove player"><i class="ti ti-x" aria-hidden="true"></i></button>
-    </div>
-    <div class="mp3-device" id="mp3-player-content">
-      <section class="mp3-screen" aria-label="Song information">
-        <div class="mp3-screen-top">
-          <span class="mp3-screen-label">MP3</span>
-          <i class="ti ti-battery-3" aria-hidden="true"></i>
-        </div>
-        <div class="mp3-song-details">
-          <img class="mp3-cover" src="./assets/images/songCover.png" alt="Default song cover" />
-          <div class="mp3-metadata">
-            <div class="mp3-field">
-              <label class="sr-only" for="mp3-song-title">Song name</label>
-              <input id="mp3-song-title" class="mp3-song-title" type="text" value="Song name" aria-label="Song name" />
-              <span class="mp3-marquee" aria-hidden="true"></span>
-            </div>
-            <div class="mp3-field">
-              <label class="sr-only" for="mp3-album-name">Album name</label>
-              <input id="mp3-album-name" type="text" value="Album name" aria-label="Album name" />
-              <span class="mp3-marquee" aria-hidden="true"></span>
-            </div>
-            <div class="mp3-field">
-              <label class="sr-only" for="mp3-singer-name">Singer name</label>
-              <input id="mp3-singer-name" type="text" value="Singer name" aria-label="Singer name" />
-              <span class="mp3-marquee" aria-hidden="true"></span>
-            </div>
-          </div>
-        </div>
-        <button class="mp3-upload" id="mp3-upload" type="button" aria-describedby="mp3-upload-hint">
-          <span>DROP AN MP3 FILE HERE</span>
-        </button>
-        <input id="mp3-file-input" type="file" accept="audio/mpeg,.mp3" hidden />
-        <p class="mp3-upload-hint sr-only" id="mp3-upload-hint">Drop an MP3 file here</p>
-        <p class="mp3-duration" id="mp3-duration" aria-label="Current time and duration">00:00 / --:--</p>
-      </section>
-
-      <div class="mp3-controls" aria-label="iPod click-wheel controls">
-        <button class="mp3-control mp3-menu" id="mp3-menu" type="button" aria-label="Minimize player"><span>MENU</span></button>
-        <button class="mp3-control mp3-skip mp3-skip-back" id="mp3-skip-back" type="button" disabled aria-label="Skip back 10 seconds"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h2v14H3zM13 5 5.5 12l7.5 7V5zm8 0-7.5 7L21 19V5z"/></svg></button>
-        <button class="mp3-control mp3-skip mp3-skip-forward" id="mp3-skip-forward" type="button" disabled aria-label="Skip forward 10 seconds"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 5h2v14h-2zM3 5l7.5 7L3 19V5zm8 0 7.5 7-7.5 7V5z"/></svg></button>
-        <button class="mp3-control mp3-play" id="mp3-play" type="button" disabled aria-label="Play song" aria-pressed="false"><svg viewBox="0 0 28 24" fill="currentColor" aria-hidden="true"><path d="M2 4v16l12-8L2 4zm16 0h3v16h-3zm6 0h3v16h-3z"/></svg></button>
-        <button class="mp3-control mp3-volume" id="mp3-volume" type="button" aria-label="Volume 50 percent. Click to change volume"><small id="mp3-volume-value">50%</small></button>
-      </div>
-      <audio id="mp3-audio" preload="metadata"></audio>
-      <p class="sr-only" id="mp3-status" role="status" aria-live="polite"></p>
-    </div>
-  </aside>
 
   <div class="project-overlay" id="project-overlay" aria-hidden="true">
     <div class="overlay-blob" id="overlay-blob" aria-hidden="true"></div>
