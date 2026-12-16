@@ -868,16 +868,18 @@ button {
     overflow-y: auto;
     opacity: 0;
     display: flex;
-    justify-content: center;
+    justify-content: safe center;
     flex-direction: column;
     align-items: flex-start;
     padding: clamp(35px,9vw,145px);
+    padding-block-start: max(110px, 9vw);
     color: var(--overlay-ink, #33291f);
     outline: 0
 }
 
 .overlay-close {
     position: absolute;
+    z-index: 3;
     top: 38px;
     right: clamp(24px,6vw,95px);
     background: rgba(255,255,255,.4);
@@ -910,8 +912,11 @@ button {
     font: 600 clamp(62px,10vw,140px)/1.05 var(--display);
     letter-spacing: -3px;
     margin: 20px 0 24px;
-    direction: ltr;
     text-align: right
+}
+
+#overlay-title:dir(rtl) {
+    letter-spacing: normal;
 }
 
 .overlay-body h2.overlay-title-compact {

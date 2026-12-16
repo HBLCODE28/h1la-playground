@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fredoka:wght@400;500;600;700&family=Playpen+Sans+Hebrew:wght@400;500;600;700&family=Redaction+50&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.49.0/dist/tabler-icons.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=20261116-always-show-remove-player" />
+  <link rel="stylesheet" href="./styles.css?v=20261216-overlay-clearance" />
   <link rel="stylesheet" href="./overlay-kicker.css?v=20261102-tabler" />
   <script>
     try {
@@ -38,8 +38,8 @@
       pointer-events: none;
     }
   </style>
-  <script src="./projects.js?v=20261216-kenes-fix" defer></script>
-  <script src="./app.js?v=20261120-remove-player" defer></script>
+  <script src="./projects.js?v=20261216-calendar-he" defer></script>
+  <script src="./app.js?v=20261216-overlay-focus" defer></script>
 </head>
 <body>
   <div class="custom-cursor" id="custom-cursor" aria-hidden="true" data-visible="false" data-mode="default">
@@ -124,7 +124,7 @@
     <div class="overlay-blob" id="overlay-blob" aria-hidden="true"></div>
     <div class="overlay-inner" id="overlay-inner" role="dialog" aria-modal="true" aria-labelledby="overlay-title" tabindex="-1">
       <button class="overlay-close" id="overlay-close" type="button" aria-label="סגירת פרויקט"><i class="ti ti-x" aria-hidden="true"></i> סגירה</button>
-      <div class="overlay-body"><span class="overlay-kicker">A LITTLE SOMETHING I MADE /</span><h2 id="overlay-title"></h2><p id="overlay-description"></p><div class="overlay-tags" id="overlay-tags"></div><div class="overlay-links" id="overlay-links"></div></div>
+      <div class="overlay-body"><span class="overlay-kicker">A LITTLE SOMETHING I MADE /</span><h2 id="overlay-title" dir="auto"></h2><p id="overlay-description"></p><div class="overlay-tags" id="overlay-tags"></div><div class="overlay-links" id="overlay-links"></div></div>
       <i class="overlay-decoration ti ti-asterisk" aria-hidden="true"></i>
     </div>
   </div>

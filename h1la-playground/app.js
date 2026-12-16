@@ -377,7 +377,7 @@
       bg.animate([start,end],{duration:730,easing:'cubic-bezier(.22,1,.36,1)',fill:'forwards'});
       inner.animate([{opacity:0,transform:'translateY(23px)'},{opacity:1,transform:'translateY(0)'}],{duration:380,delay:380,easing:'ease-out',fill:'forwards'});
     }
-    setTimeout(()=>{inner.style.opacity='1';closeButton.focus();},reduceMotion.matches?0:710);
+    setTimeout(()=>{inner.style.opacity='1';closeButton.focus({preventScroll:true});},reduceMotion.matches?0:710);
   }
   function closeProject(){
     if(!active||closing)return;closing=true;

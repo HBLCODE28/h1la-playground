@@ -39,4 +39,15 @@ window.PROJECTS = [
         color: "#A46229",
         icon: "device-gamepad-2"
     },
+	{
+    id: "KenesCalendar",
+    title: "יומן כנסים",
+    subtitle: "יומן כנסים",
+    description: "יומן שמרכז את כל כנסי האנימה והפנטזיה הישראליים! עם עדכונים לגבי הרשמות",
+    technologies: ["JS","HTML","PHP"],
+    github: "https://github.com/HBLCODE28/KenesCalendar",
+    website: "https://kenes.h1la.com/",
+    color: "#feeac7",
+    icon: "calendar"
+    }
 ];
