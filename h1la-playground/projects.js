@@ -38,5 +38,5 @@ window.PROJECTS = [
         github: "https://github.com/HBLCODE28/TaerOti",
         color: "#A46229",
         icon: "device-gamepad-2"
-    }
+    },
 ];
