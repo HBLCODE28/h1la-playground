@@ -82,3 +82,7 @@ sample_data/
 .cache/
 tmp/
 temp/
+
+# Internal agent directory
+_CODEX/
+**/_CODEX/
